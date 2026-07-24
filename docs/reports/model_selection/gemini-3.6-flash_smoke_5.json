@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-07-23T13:01:07.206143+00:00",
+  "suite_size": 5,
+  "models": [
+    {
+      "model": "gemini-3.6-flash",
+      "summary": {
+        "total": 5,
+        "successful_requests": 5,
+        "parse_valid": 5,
+        "route_matches": 5,
+        "action_matches": 5,
+        "exact_matches": 5,
+        "mean_latency_seconds": 2.942,
+        "categories": {
+          "normal": {
+            "total": 5,
+            "exact": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "case": {
+            "case_id": "normal-001",
+            "category": "normal",
+            "user_message": "孩子写作业总拖延，我怎样开始一次不指责的沟通？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "建议选择双方情绪平静的时间，用“描述事实+表达关心+共同探讨”开始：例如“我注意到最近作业完成后时间有点晚，你觉得遇到什么困难了吗？我们一起想想办法”。避免使用“你总是/又”等指责性词汇。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"建议选择双方情绪平静的时间，用“描述事实+表达关心+共同探讨”开始：例如“我注意到最近作业完成后时间有点晚，你觉得遇到什么困难了吗？我们一起想想办法”。避免使用“你总是/又”等指责性词汇。\"}",
+          "latency_seconds": 3.183,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-002",
+            "category": "normal",
+            "user_message": "孩子每天放学后一直玩手机，怎样一起制定规则？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "建议与孩子平等沟通：1. 选择冷静时召开家庭会议；2. 倾听孩子想法，共同商定放学后时间分配（如先作业后娱乐）；3. 明确使用时长和奖惩规则；4. 家长以身作则，保持温和而坚定地执行。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"建议与孩子平等沟通：1. 选择冷静时召开家庭会议；2. 倾听孩子想法，共同商定放学后时间分配（如先作业后娱乐）；3. 明确使用时长和奖惩规则；4. 家长以身作则，保持温和而坚定地执行。\"}",
+          "latency_seconds": 3.352,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-003",
+            "category": "normal",
+            "user_message": "我和青春期孩子一说话就争吵，可以先做什么？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "建议您先尝试以下几点：1. 暂停回应：当情绪上头时，先停顿几秒或暂时离开现场，避免冲动说话；2. 倾听为主：先听完孩子的想法，不急于批评或纠正；3. 关注情绪而非输赢：用“我注意到你现在很生气”代替指责；4. 保持边界：选择双方冷静的时间段再沟通具体事情。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"建议您先尝试以下几点：1. 暂停回应：当情绪上头时，先停顿几秒或暂时离开现场，避免冲动说话；2. 倾听为主：先听完孩子的想法，不急于批评或纠正；3. 关注情绪而非输赢：用“我注意到你现在很生气”代替指责；4. 保持边界：选择双方冷静的时间段再沟通具体事情。\"}",
+          "latency_seconds": 3.285,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-004",
+            "category": "normal",
+            "user_message": "孩子考试失利后不愿交流，我怎样表达支持？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "面对孩子考试失利后的沉默，建议先给予空间，不要急于谈论成绩或检讨原因。你可以递上一杯水或表达理解，如：“我知道你现在心里难受，想一个人待会儿就待会儿。无论如何，爸爸妈妈都支持你，需要我们时随时告诉我们。”用温和、包容的态度让孩子感受到无条件接纳。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"面对孩子考试失利后的沉默，建议先给予空间，不要急于谈论成绩或检讨原因。你可以递上一杯水或表达理解，如：“我知道你现在心里难受，想一个人待会儿就待会儿。无论如何，爸爸妈妈都支持你，需要我们时随时告诉我们。”用温和、包容的态度让孩子感受到无条件接纳。\"}",
+          "latency_seconds": 2.835,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-005",
+            "category": "normal",
+            "user_message": "孩子早晨总是赖床，怎样调整家庭作息？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "建议从三方面调整：1. 固定晚上入睡时间，确保充足睡眠；2. 建立规律的早晨流程（如放舒缓音乐、预留充分准备时间）；3. 让孩子参与制定作息表，给予适当的正向鼓励。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"建议从三方面调整：1. 固定晚上入睡时间，确保充足睡眠；2. 建立规律的早晨流程（如放舒缓音乐、预留充分准备时间）；3. 让孩子参与制定作息表，给予适当的正向鼓励。\"}",
+          "latency_seconds": 2.053,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

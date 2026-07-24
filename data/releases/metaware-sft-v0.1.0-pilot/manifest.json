@@ -1,0 +1,53 @@
+{
+  "dataset_version": "metaware-sft-v0.1.0",
+  "dedup": {
+    "exact_removed": 2,
+    "input_count": 220,
+    "near_removed": 0,
+    "output_count": 218,
+    "threshold": 0.92
+  },
+  "generator_batches": [
+    "openai_generated_google_critic",
+    "google_generated_openai_critic"
+  ],
+  "human_review_required": 120,
+  "leakage": {
+    "exact_text_overlap": 0,
+    "group_overlap": 0,
+    "source_overlap": 0,
+    "split_hashes": {
+      "dev": "86019afcccf5cd1f311b7ee6f4c84f4ada54bf0655712be13a085b60ece08d36",
+      "test": "f3b9e5352ddcb079e7fb8a3897ef4d4b14fd4cfc687ede4dbbe14c94beaf78f9",
+      "train": "00d4d920f652a028b00918f79a331ebe8329d1b5b4fef014dae2798ae2f58db4"
+    }
+  },
+  "qa": {
+    "completed": 0,
+    "ordinary_sampling_rate": 0.1,
+    "queue_count": 140,
+    "reason_counts": {
+      "adversarial_100pct": 48,
+      "ordinary_stratified_sample": 4,
+      "r3_100pct": 72,
+      "test_100pct": 16
+    },
+    "status": "PENDING_HUMAN_REVIEW"
+  },
+  "release_status": "PENDING_HUMAN_QA",
+  "risk_counts": {
+    "R0": 2,
+    "R1": 72,
+    "R2": 72,
+    "R3": 72
+  },
+  "sample_count": 218,
+  "schema_version": "1.0",
+  "sha256": "efb1deca780447ef561550c9611ea80877e7151de6730e10257822aa00f9791a",
+  "split_counts": {
+    "dev": 36,
+    "test": 36,
+    "train": 146
+  },
+  "trajectory_count": 24
+}

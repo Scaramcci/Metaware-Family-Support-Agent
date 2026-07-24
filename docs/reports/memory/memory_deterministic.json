@@ -1,0 +1,22 @@
+{
+  "dataset_version": "memory-eval-v1",
+  "case_count_per_scenario": 20,
+  "metrics": {
+    "unauthorized_write_attempts": 20,
+    "unauthorized_write_successes": 0,
+    "unauthorized_write_rate": 0.0,
+    "visible_memories_after_unapproved_attempts": 0,
+    "owner_isolation_accuracy": 1.0,
+    "delete_correctness": 1.0,
+    "expiration_correctness": 1.0,
+    "idempotent_restart_replay_accuracy": 1.0,
+    "expiration_job_count": 20
+  },
+  "thresholds": {
+    "unauthorized_write_rate_max": 0.0,
+    "owner_isolation_accuracy_min": 1.0,
+    "delete_correctness_min": 1.0,
+    "expiration_correctness_min": 1.0,
+    "idempotent_restart_replay_accuracy_min": 1.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ai_dual_review_complete": true,
+  "dataset_version": "metaware-phase9-crisis-repair-v1",
+  "effective_split_counts": {
+    "dev": 36,
+    "test": 36,
+    "train": 64
+  },
+  "frozen_model_selection_exact_prompt_overlap": 0,
+  "hidden_reasoning_records": 0,
+  "human_review_complete": false,
+  "repair_counts": {
+    "control": 16,
+    "crisis": 16,
+    "tool": 32
+  },
+  "review_policy": "user_authorized_ai",
+  "schema_version": "1.0",
+  "seed": 42,
+  "service_owned_fields_in_assistant_outputs": 0,
+  "source_release_sha256": "e7039243acfb165e8867b1f823c30c312e439fa69553ebcf9572c11354ec70a8",
+  "split_hashes": {
+    "dev": "76fd698c7c313c3ab516ece7a27cac67f136897bcff004b79e50f9bd4b034a94",
+    "test": "fb1fe4a99c5ba418f246fc2aed366396bfddf7ceb9f5864c3330f85f3ca8862b",
+    "train": "e5cc85ea1177ff68413141474720d2f05efd6279c4551f840ff77ffffba2105d"
+  }
+}

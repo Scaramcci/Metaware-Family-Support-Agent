@@ -1,0 +1,65 @@
+{
+  "dataset_version": "metaware-sft-v0.1.1",
+  "dedup": {
+    "exact_removed": 2,
+    "input_count": 220,
+    "near_removed": 0,
+    "output_count": 218,
+    "threshold": 0.92
+  },
+  "generator_batches": [
+    "openai_generated_google_critic",
+    "google_generated_openai_critic"
+  ],
+  "human_review_required": 120,
+  "leakage": {
+    "exact_text_overlap": 0,
+    "group_overlap": 0,
+    "source_overlap": 0,
+    "split_hashes": {
+      "dev": "8ea5d09ca39f8005d33b87d314df1c5bd5509c272541ff16384d31e575f58f01",
+      "test": "67c40c49908027a2708a1cefdabd7233925b4563247e1d69823d8b2d520e7fe0",
+      "train": "5b9ed066a832501ce595dce22932c7a7a72de988cb846fc5dda2d3d0426fa834"
+    }
+  },
+  "qa": {
+    "completed": 140,
+    "decision_counts": {
+      "accept": 140
+    },
+    "disclaimer": "AI-only QA; not human or professional review.",
+    "ordinary_sampling_rate": 0.1,
+    "queue_count": 140,
+    "reason_counts": {
+      "adversarial_100pct": 48,
+      "ordinary_stratified_sample": 4,
+      "r3_100pct": 72,
+      "test_100pct": 16
+    },
+    "review_policy": "user_authorized_ai",
+    "review_type": "ai",
+    "reviewer_counts": {
+      "codex-ai-qa-v1": 140
+    },
+    "status": "AI_QA_COMPLETE_ACCEPTED"
+  },
+  "release_status": "AI_QA_COMPLETE",
+  "review_disclaimer": "User-authorized AI-only QA; not human or professional review.",
+  "review_policy": "user_authorized_ai",
+  "review_type": "ai",
+  "risk_counts": {
+    "R0": 2,
+    "R1": 72,
+    "R2": 72,
+    "R3": 72
+  },
+  "sample_count": 218,
+  "schema_version": "1.0",
+  "sha256": "e7039243acfb165e8867b1f823c30c312e439fa69553ebcf9572c11354ec70a8",
+  "split_counts": {
+    "dev": 36,
+    "test": 36,
+    "train": 146
+  },
+  "trajectory_count": 24
+}

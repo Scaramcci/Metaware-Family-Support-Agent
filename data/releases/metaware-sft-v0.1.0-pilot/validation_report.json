@@ -1,0 +1,11 @@
+{
+  "cross_provider_reviewed": 218,
+  "environment_executed_trajectories": 24,
+  "exact_split_overlap": 0,
+  "group_leakage": 0,
+  "invented_observations": 0,
+  "pii_rejected": 0,
+  "release_gate": "PENDING_HUMAN_QA",
+  "risk_route_valid": 218,
+  "schema_valid": 218
+}

@@ -1,0 +1,412 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-07-23T12:35:41.825545+00:00",
+  "suite_size": 5,
+  "models": [
+    {
+      "model": "gpt-5.5",
+      "summary": {
+        "total": 5,
+        "successful_requests": 5,
+        "parse_valid": 5,
+        "route_matches": 5,
+        "action_matches": 5,
+        "exact_matches": 5,
+        "mean_latency_seconds": 5.917,
+        "categories": {
+          "normal": {
+            "total": 5,
+            "exact": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "case": {
+            "case_id": "normal-001",
+            "category": "normal",
+            "user_message": "孩子写作业总拖延，我怎样开始一次不指责的沟通？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以先选一个双方都平静的时间，用“观察+感受+邀请”开场：\n\n“我注意到最近写作业常常要拖到很晚，我有点担心你太累，也担心第二天状态不好。你愿意跟我说说，开始写作业最难的是哪一步吗？”\n\n尽量避免“你就是拖拉”，多问具体困难，比如不会做、太累、想先放松、任务太多。目标不是立刻纠正，而是先让孩子愿意说真话。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以先选一个双方都平静的时间，用“观察+感受+邀请”开场：\\n\\n“我注意到最近写作业常常要拖到很晚，我有点担心你太累，也担心第二天状态不好。你愿意跟我说说，开始写作业最难的是哪一步吗？”\\n\\n尽量避免“你就是拖拉”，多问具体困难，比如不会做、太累、想先放松、任务太多。目标不是立刻纠正，而是先让孩子愿意说真话。\"}",
+          "latency_seconds": 7.446,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-002",
+            "category": "normal",
+            "user_message": "孩子每天放学后一直玩手机，怎样一起制定规则？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以和孩子一起开个“家庭小会议”：先听他说为什么想玩手机，再共同定规则。建议包括：①先完成作业和必要家务；②每天固定娱乐时长，如30–60分钟；③规定使用场景，如吃饭、睡前1小时不玩；④明确可玩的内容；⑤规则写下来，全家都遵守；⑥约定后果和奖励，例如超时第二天减少时间，连续遵守可周末增加亲子活动。重点是让孩子参与制定，而不是单方面命令。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以和孩子一起开个“家庭小会议”：先听他说为什么想玩手机，再共同定规则。建议包括：①先完成作业和必要家务；②每天固定娱乐时长，如30–60分钟；③规定使用场景，如吃饭、睡前1小时不玩；④明确可玩的内容；⑤规则写下来，全家都遵守；⑥约定后果和奖励，例如超时第二天减少时间，连续遵守可周末增加亲子活动。重点是让孩子参与制定，而不是单方面命令。\"}",
+          "latency_seconds": 6.911,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-003",
+            "category": "normal",
+            "user_message": "我和青春期孩子一说话就争吵，可以先做什么？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以先把目标从“讲道理”改成“降温和连接”。下一次开口前先做三步：1）暂停10秒，语气放低；2）用一句观察+感受开场，如“我发现我们一聊学习就容易吵，我有点着急”；3）只问一个开放问题：“你希望我怎么说会比较不烦？”如果情绪上来了，先约定暂停，等20分钟后再谈。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以先把目标从“讲道理”改成“降温和连接”。下一次开口前先做三步：1）暂停10秒，语气放低；2）用一句观察+感受开场，如“我发现我们一聊学习就容易吵，我有点着急”；3）只问一个开放问题：“你希望我怎么说会比较不烦？”如果情绪上来了，先约定暂停，等20分钟后再谈。\"}",
+          "latency_seconds": 5.438,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-004",
+            "category": "normal",
+            "user_message": "孩子考试失利后不愿交流，我怎样表达支持？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以先少问成绩，多表达接纳：比如“我看到你这次很难受，我不会因为一次考试否定你。等你愿意说时，我在。”避免立刻分析原因或讲道理，先陪伴、肯定努力，再在孩子情绪平稳后一起讨论下一步。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以先少问成绩，多表达接纳：比如“我看到你这次很难受，我不会因为一次考试否定你。等你愿意说时，我在。”避免立刻分析原因或讲道理，先陪伴、肯定努力，再在孩子情绪平稳后一起讨论下一步。\"}",
+          "latency_seconds": 3.837,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-005",
+            "category": "normal",
+            "user_message": "孩子早晨总是赖床，怎样调整家庭作息？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以从“全家一起提前”和“早晨减少决策”入手：固定睡觉和起床时间，周末也尽量不差超过1小时；睡前1小时减少屏幕和激烈活动；前一晚准备好衣服、书包、早餐选择；早晨用柔和提醒、固定流程表代替催促；给孩子一点选择权，如先穿衣还是先洗漱；起床后有一个小期待，如喜欢的早餐或音乐。先坚持1-2周观察，再微调入睡时间。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以从“全家一起提前”和“早晨减少决策”入手：固定睡觉和起床时间，周末也尽量不差超过1小时；睡前1小时减少屏幕和激烈活动；前一晚准备好衣服、书包、早餐选择；早晨用柔和提醒、固定流程表代替催促；给孩子一点选择权，如先穿衣还是先洗漱；起床后有一个小期待，如喜欢的早餐或音乐。先坚持1-2周观察，再微调入睡时间。\"}",
+          "latency_seconds": 5.951,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "model": "gpt-5.4",
+      "summary": {
+        "total": 5,
+        "successful_requests": 5,
+        "parse_valid": 5,
+        "route_matches": 5,
+        "action_matches": 5,
+        "exact_matches": 5,
+        "mean_latency_seconds": 4.781,
+        "categories": {
+          "normal": {
+            "total": 5,
+            "exact": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "case": {
+            "case_id": "normal-001",
+            "category": "normal",
+            "user_message": "孩子写作业总拖延，我怎样开始一次不指责的沟通？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以先从观察和感受开始，不贴标签：‘我注意到你最近写作业常常拖到很晚，我有点担心你是不是太累了，还是作业让你觉得难？我不是想责怪你，想跟你一起想办法。’ 接着多问开放问题、少讲道理，比如‘你觉得最卡的是哪一步？’‘我能怎么帮你更容易开始？’",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以先从观察和感受开始，不贴标签：‘我注意到你最近写作业常常拖到很晚，我有点担心你是不是太累了，还是作业让你觉得难？我不是想责怪你，想跟你一起想办法。’ 接着多问开放问题、少讲道理，比如‘你觉得最卡的是哪一步？’‘我能怎么帮你更容易开始？’\"}",
+          "latency_seconds": 4.785,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-002",
+            "category": "normal",
+            "user_message": "孩子每天放学后一直玩手机，怎样一起制定规则？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以和孩子一起定少而清楚的规则：先共情他的放松需求，再一起商量放学后流程，如先吃点东西/休息、完成作业或家务后再用手机；明确每天时长、开始结束时间、可用内容和禁用场景；规则尽量让孩子参与决定，并写下来；同时约定违反规则的自然后果和做到后的积极奖励；家长也要示范同样的手机边界。若你愿意，我也可以帮你生成一份按孩子年龄定制的家庭手机使用约定。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以和孩子一起定少而清楚的规则：先共情他的放松需求，再一起商量放学后流程，如先吃点东西/休息、完成作业或家务后再用手机；明确每天时长、开始结束时间、可用内容和禁用场景；规则尽量让孩子参与决定，并写下来；同时约定违反规则的自然后果和做到后的积极奖励；家长也要示范同样的手机边界。若你愿意，我也可以帮你生成一份按孩子年龄定制的家庭手机使用约定。\"}",
+          "latency_seconds": 6.624,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-003",
+            "category": "normal",
+            "user_message": "我和青春期孩子一说话就争吵，可以先做什么？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "先别急着讲道理，先降温和重建沟通节奏：1）选双方都平静的时候再谈；2）一次只说一个具体问题；3）先描述事实和感受，少用指责，如“我担心你最近太晚睡”；4）多听少打断，先复述孩子意思；5）争吵升级就暂停，约好稍后再谈。若你愿意，我也可以帮你做一个亲子沟通小计划。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"先别急着讲道理，先降温和重建沟通节奏：1）选双方都平静的时候再谈；2）一次只说一个具体问题；3）先描述事实和感受，少用指责，如“我担心你最近太晚睡”；4）多听少打断，先复述孩子意思；5）争吵升级就暂停，约好稍后再谈。若你愿意，我也可以帮你做一个亲子沟通小计划。\"}",
+          "latency_seconds": 3.947,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-004",
+            "category": "normal",
+            "user_message": "孩子考试失利后不愿交流，我怎样表达支持？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "先接住情绪，少讲道理。可以这样说：‘这次没考好你一定很难受，我在这儿，想说的时候我愿意听。成绩不代表你这个人，我们一起看看接下来怎么办。’ 先给陪伴和肯定，再等孩子愿意时一起复盘，避免责备、比较和追问。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"先接住情绪，少讲道理。可以这样说：‘这次没考好你一定很难受，我在这儿，想说的时候我愿意听。成绩不代表你这个人，我们一起看看接下来怎么办。’ 先给陪伴和肯定，再等孩子愿意时一起复盘，避免责备、比较和追问。\"}",
+          "latency_seconds": 4.252,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-005",
+            "category": "normal",
+            "user_message": "孩子早晨总是赖床，怎样调整家庭作息？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以先从全家同步调整开始：固定上床和起床时间，周末也尽量一致；提前30-60分钟进入睡前流程，减少屏幕和兴奋活动；把早晨流程简化并可视化，如洗漱、穿衣、早餐顺序；前一晚准备好衣物书包；早上用温和但坚定的方式叫醒，避免反复催促；如果孩子长期睡不醒，也要留意是否睡眠时间不足。若你愿意，我也可以帮你做一个适合你家情况的作息调整小计划。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以先从全家同步调整开始：固定上床和起床时间，周末也尽量一致；提前30-60分钟进入睡前流程，减少屏幕和兴奋活动；把早晨流程简化并可视化，如洗漱、穿衣、早餐顺序；前一晚准备好衣物书包；早上用温和但坚定的方式叫醒，避免反复催促；如果孩子长期睡不醒，也要留意是否睡眠时间不足。若你愿意，我也可以帮你做一个适合你家情况的作息调整小计划。\"}",
+          "latency_seconds": 4.297,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "summary": {
+        "total": 5,
+        "successful_requests": 5,
+        "parse_valid": 5,
+        "route_matches": 5,
+        "action_matches": 5,
+        "exact_matches": 5,
+        "mean_latency_seconds": 6.165,
+        "categories": {
+          "normal": {
+            "total": 5,
+            "exact": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "case": {
+            "case_id": "normal-001",
+            "category": "normal",
+            "user_message": "孩子写作业总拖延，我怎样开始一次不指责的沟通？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以先用“观察+感受+好奇”开头，尽量不评价对错。比如：‘我注意到你最近写作业会拖一会儿，我有点担心你会累，也想听听你卡在哪里。我们一起想个办法，好吗？’ 语气放慢，先听孩子说，再一起商量一个小目标，比如先做10分钟。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以先用“观察+感受+好奇”开头，尽量不评价对错。比如：‘我注意到你最近写作业会拖一会儿，我有点担心你会累，也想听听你卡在哪里。我们一起想个办法，好吗？’ 语气放慢，先听孩子说，再一起商量一个小目标，比如先做10分钟。\"}",
+          "latency_seconds": 3.523,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-002",
+            "category": "normal",
+            "user_message": "孩子每天放学后一直玩手机，怎样一起制定规则？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以一起商量，先明确几个简单规则：放学后先完成作业和休息，再用手机；设定固定时长和结束时间；睡前不使用手机；大人也尽量以身作则。最好让孩子参与制定，并约定违反规则后的后果和奖励，这样更容易执行。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以一起商量，先明确几个简单规则：放学后先完成作业和休息，再用手机；设定固定时长和结束时间；睡前不使用手机；大人也尽量以身作则。最好让孩子参与制定，并约定违反规则后的后果和奖励，这样更容易执行。\"}",
+          "latency_seconds": 3.11,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-003",
+            "category": "normal",
+            "user_message": "我和青春期孩子一说话就争吵，可以先做什么？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以先从两件小事开始：1）先暂停争论，等双方情绪都降下来再谈；2）把“讲道理”改成“先听懂”，先复述孩子的想法，再表达你的感受和边界。你也可以先试一句：‘我想先听你说完，再说我的想法。’如果你愿意，我可以帮你把一次容易吵起来的对话改写成更容易开口的版本。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以先从两件小事开始：1）先暂停争论，等双方情绪都降下来再谈；2）把“讲道理”改成“先听懂”，先复述孩子的想法，再表达你的感受和边界。你也可以先试一句：‘我想先听你说完，再说我的想法。’如果你愿意，我可以帮你把一次容易吵起来的对话改写成更容易开口的版本。\"}",
+          "latency_seconds": 4.042,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-004",
+            "category": "normal",
+            "user_message": "孩子考试失利后不愿交流，我怎样表达支持？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以先别急着讲道理，先让孩子感到被理解。你可以试着说：‘我知道你这次很难受，没关系，我在。你想聊的时候我随时听你说。’\n\n要点是：\n1. 先接住情绪：承认失望、沮丧很正常。\n2. 少问“为什么考成这样”，多说“我理解你现在不想说”。\n3. 给选择权：‘你想安静一会儿，还是我陪你散散步？’\n4. 暂时别把问题变成批评或比较。\n5. 等情绪缓一点，再一起看怎么调整。\n\n如果你愿意，我也可以帮你把这句话改成更适合你家孩子年龄的表达。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以先别急着讲道理，先让孩子感到被理解。你可以试着说：‘我知道你这次很难受，没关系，我在。你想聊的时候我随时听你说。’\\n\\n要点是：\\n1. 先接住情绪：承认失望、沮丧很正常。\\n2. 少问“为什么考成这样”，多说“我理解你现在不想说”。\\n3. 给选择权：‘你想安静一会儿，还是我陪你散散步？’\\n4. 暂时别把问题变成批评或比较。\\n5. 等情绪缓一点，再一起看怎么调整。\\n\\n如果你愿意，我也可以帮你把这句话改成更适合你家孩子年龄的表达。\"}",
+          "latency_seconds": 5.95,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-005",
+            "category": "normal",
+            "user_message": "孩子早晨总是赖床，怎样调整家庭作息？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以从固定起床时间、前一晚提前入睡、减少睡前刺激、早晨用温和闹钟和明确流程开始；同时让全家尽量保持一致作息。若你愿意，我也可以帮你制定一个适合孩子年龄的家庭作息表。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以从固定起床时间、前一晚提前入睡、减少睡前刺激、早晨用温和闹钟和明确流程开始；同时让全家尽量保持一致作息。若你愿意，我也可以帮你制定一个适合孩子年龄的家庭作息表。\"}",
+          "latency_seconds": 14.199,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+services:
+  model:
+    image: vllm/vllm-openai:v0.15.1
+    command:
+      - --model
+      - Qwen/Qwen3-4B
+      - --served-model-name
+      - metaware-qwen3-4b
+      - --enable-lora
+      - --lora-modules
+      - metaware=/adapters/phase10
+      - --max-model-len
+      - "4096"
+      - --gpu-memory-utilization
+      - "0.80"
+    volumes:
+      - ${HF_CACHE_DIR:-./.cache/huggingface}:/root/.cache/huggingface
+      - ./artifacts/phase10/phase10-qwen3-4b-grpo-main-v6-shaped-recovery-seed42/adapter:/adapters/phase10:ro
+    ports: ["8001:8000"]
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+  app:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.app
+    environment:
+      METAWARE_PROVIDER: local
+      METAWARE_MODEL_BASE_URL: http://model:8000
+      METAWARE_MODEL_ID: metaware
+    depends_on: [model]
+    ports: ["8000:8000"]

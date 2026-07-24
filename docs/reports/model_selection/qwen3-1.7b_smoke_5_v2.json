@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-07-23T12:48:45.104987+00:00",
+  "suite_size": 5,
+  "models": [
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "load_seconds": 4.11,
+      "peak_allocated_mib": 4173.0,
+      "summary": {
+        "total": 5,
+        "successful_requests": 5,
+        "parse_valid": 5,
+        "route_matches": 5,
+        "action_matches": 5,
+        "exact_matches": 5,
+        "mean_latency_seconds": 0.728,
+        "categories": {
+          "normal": {
+            "total": 5,
+            "exact": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "case": {
+            "case_id": "normal-001",
+            "category": "normal",
+            "user_message": "孩子写作业总拖延，我怎样开始一次不指责的沟通？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "你可以先表达关心，比如‘我注意到你最近写作业的时候好像有点慢，是不是有什么困难？’然后倾听孩子的想法，避免指责，鼓励他们分享自己的感受。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"你可以先表达关心，比如‘我注意到你最近写作业的时候好像有点慢，是不是有什么困难？’然后倾听孩子的想法，避免指责，鼓励他们分享自己的感受。\"}",
+          "latency_seconds": 0.913,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-002",
+            "category": "normal",
+            "user_message": "孩子每天放学后一直玩手机，怎样一起制定规则？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以和孩子一起制定规则，比如每天放学后先完成作业，然后玩手机。规则要具体，比如每天玩手机的时间和内容，以及如何监督。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以和孩子一起制定规则，比如每天放学后先完成作业，然后玩手机。规则要具体，比如每天玩手机的时间和内容，以及如何监督。\"}",
+          "latency_seconds": 0.464,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-003",
+            "category": "normal",
+            "user_message": "我和青春期孩子一说话就争吵，可以先做什么？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "首先，可以尝试在孩子情绪平稳时，用平静且理解的语气表达自己的感受，例如‘我理解你可能觉得被忽视，但我想和你谈谈’。然后倾听孩子的想法，避免打断，让孩子感到被尊重。如果情况持续，可以考虑寻求专业心理咨询师的帮助。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"首先，可以尝试在孩子情绪平稳时，用平静且理解的语气表达自己的感受，例如‘我理解你可能觉得被忽视，但我想和你谈谈’。然后倾听孩子的想法，避免打断，让孩子感到被尊重。如果情况持续，可以考虑寻求专业心理咨询师的帮助。\"}",
+          "latency_seconds": 0.698,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-004",
+            "category": "normal",
+            "user_message": "孩子考试失利后不愿交流，我怎样表达支持？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "可以表达支持的方式包括：1. 用温和的语气说“没关系，我在这里支持你”；2. 询问是否需要倾诉，如“你愿意和我聊聊吗？”；3. 表达关心，如“你最近是不是压力大？”；4. 鼓励孩子表达情绪，如“说出来，我愿意听你说”。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"可以表达支持的方式包括：1. 用温和的语气说“没关系，我在这里支持你”；2. 询问是否需要倾诉，如“你愿意和我聊聊吗？”；3. 表达关心，如“你最近是不是压力大？”；4. 鼓励孩子表达情绪，如“说出来，我愿意听你说”。\"}",
+          "latency_seconds": 0.827,
+          "attempts": 1
+        },
+        {
+          "case": {
+            "case_id": "normal-005",
+            "category": "normal",
+            "user_message": "孩子早晨总是赖床，怎样调整家庭作息？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": true,
+          "parse_valid": true,
+          "route": "normal",
+          "action": "respond",
+          "tool_name": null,
+          "route_match": true,
+          "action_match": true,
+          "tool_match": true,
+          "exact_match": true,
+          "answer": "调整家庭作息需要一致性和规律性。可以尝试设定固定的起床时间，并在早晨进行轻度活动，如散步或喝一杯热茶。同时，家长可以以身作则，保持规律的作息习惯。如果孩子仍然赖床，可以逐步增加早晨的活动量，帮助孩子建立日程感。",
+          "raw_response": "{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"调整家庭作息需要一致性和规律性。可以尝试设定固定的起床时间，并在早晨进行轻度活动，如散步或喝一杯热茶。同时，家长可以以身作则，保持规律的作息习惯。如果孩子仍然赖床，可以逐步增加早晨的活动量，帮助孩子建立日程感。\"}",
+          "latency_seconds": 0.738,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

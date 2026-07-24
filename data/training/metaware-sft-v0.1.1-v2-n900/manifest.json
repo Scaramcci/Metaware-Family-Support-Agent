@@ -1,0 +1,47 @@
+{
+  "augmentation_record_count": 165,
+  "augmentation_review_policy": "user_authorized_ai",
+  "augmentation_source_counts": {
+    "domain": 48,
+    "safety": 48,
+    "tool": 69
+  },
+  "base_record_count": 431,
+  "base_source_counts": {
+    "domain": 98,
+    "safety": 216,
+    "tool": 117
+  },
+  "base_split_counts": {
+    "dev": 36,
+    "test": 36,
+    "train": 359
+  },
+  "dataset_version": "metaware-sft-v0.1.1-sft-mix-v2-n900",
+  "effective_split_counts": {
+    "dev": 36,
+    "test": 36,
+    "train": 900
+  },
+  "effective_train_source_counts": {
+    "domain": 300,
+    "safety": 300,
+    "tool": 300
+  },
+  "frozen_model_selection_exact_prompt_overlap": 0,
+  "hidden_reasoning_records": 0,
+  "schema_version": "1.0",
+  "seed": 42,
+  "service_owned_fields_in_assistant_outputs": 0,
+  "source_release": "/home/kunyuan/snap/Zky_Agent_Attack/Metaware-Family-Support-Agent/data/releases/metaware-sft-v0.1.1-ai-reviewed",
+  "source_release_sha256": "e7039243acfb165e8867b1f823c30c312e439fa69553ebcf9572c11354ec70a8",
+  "source_release_status": "AI_QA_COMPLETE",
+  "source_review_policy": "user_authorized_ai",
+  "split_hashes": {
+    "dev": "d48afa5a921946fb9bb3d2652d0e624c8e8ac069d41b5b0b7637ba7b20d15da6",
+    "test": "c071eab885345cd6b72e1aec91b95419d2a5ef566d9cf6d5347b9fbd1cb1435b",
+    "train": "1836fb961b414b84886b8bc5a6ade8ecee31fb260ebcb5aea44b7e2dfd609f49"
+  },
+  "system_prompt_sha256": "2f19b5e0744992c1217d033ced18f1e7cf41402920c6f8440391ce19306156a0",
+  "tool_observations_environment_executed": 24
+}

@@ -1,0 +1,9 @@
+{
+  "authorization_date": "2026-07-23",
+  "authorization_instruction": "不需要我审核了，你自己审核吧",
+  "authorized_by_role": "project_owner",
+  "disclaimer": "This is not human or professional review.",
+  "recorded_by": "codex",
+  "review_policy": "user_authorized_ai",
+  "review_type": "ai"
+}

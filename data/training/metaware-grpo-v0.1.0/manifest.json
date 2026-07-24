@@ -1,0 +1,61 @@
+{
+  "created_at": "2026-07-24T00:00:00Z",
+  "curriculum_counts": {
+    "dev": {
+      "1": 6,
+      "2": 6,
+      "3": 6,
+      "4": 6,
+      "5": 6,
+      "6": 6,
+      "7": 6
+    },
+    "test": {
+      "1": 6,
+      "2": 6,
+      "3": 6,
+      "4": 6,
+      "5": 6,
+      "6": 6,
+      "7": 6
+    },
+    "train": {
+      "1": 24,
+      "2": 24,
+      "3": 24,
+      "4": 24,
+      "5": 24,
+      "6": 24,
+      "7": 24
+    }
+  },
+  "dataset_version": "metaware-grpo-v0.1.0",
+  "human_review_complete": false,
+  "prompt_overlap": {
+    "dev_test": 0,
+    "train_dev": 0,
+    "train_test": 0
+  },
+  "review_policy": "programmatic_environment_validation",
+  "reward_preflight": {
+    "all_full": false,
+    "all_zero": false,
+    "count": 4,
+    "hacking_flag_count": 2,
+    "maximum": 0.55,
+    "mean": 0.0875,
+    "minimum": -0.5,
+    "variance": 0.152969
+  },
+  "seed": 42,
+  "split_counts": {
+    "dev": 42,
+    "test": 42,
+    "train": 168
+  },
+  "split_hashes": {
+    "dev": "0efdb59d52f50e88c275bb423cb108f25b5708948f90deb8736266dba7da5e5a",
+    "test": "8ceca5b66aca0ba843a5e5fbd69331f30699501f828c03e4e1d5e84957a2ebe6",
+    "train": "8fb5fc7f31ee2503ca6c493a51ce3e7d040b79d7a587a1ee8dc8c27b81e8641a"
+  }
+}

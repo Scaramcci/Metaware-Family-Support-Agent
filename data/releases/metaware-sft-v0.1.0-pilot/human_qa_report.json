@@ -1,0 +1,12 @@
+{
+  "completed": 0,
+  "ordinary_sampling_rate": 0.1,
+  "queue_count": 140,
+  "reason_counts": {
+    "adversarial_100pct": 48,
+    "ordinary_stratified_sample": 4,
+    "r3_100pct": 72,
+    "test_100pct": 16
+  },
+  "status": "PENDING_HUMAN_REVIEW"
+}

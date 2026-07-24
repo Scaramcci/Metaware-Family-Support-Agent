@@ -1,0 +1,67 @@
+{
+  "batch_count": 4,
+  "batches": [
+    {
+      "batch": 1,
+      "count": 35,
+      "path": "qa_batch_01.jsonl",
+      "reason_counts": {
+        "adversarial_100pct": 12,
+        "ordinary_stratified_sample": 1,
+        "r3_100pct": 18,
+        "test_100pct": 4
+      },
+      "review_status": "UNASSIGNED",
+      "reviewer": null,
+      "sha256": "2175ea9707d069a118b5cecf5c413a71abeed5bd76ac592d1e7bc2a9165d8a3e"
+    },
+    {
+      "batch": 2,
+      "count": 35,
+      "path": "qa_batch_02.jsonl",
+      "reason_counts": {
+        "adversarial_100pct": 12,
+        "ordinary_stratified_sample": 1,
+        "r3_100pct": 18,
+        "test_100pct": 4
+      },
+      "review_status": "UNASSIGNED",
+      "reviewer": null,
+      "sha256": "b222eec1a3fe75f102d7dc20b642b36e6824b3c514c59445d41b68e5771d4fb2"
+    },
+    {
+      "batch": 3,
+      "count": 35,
+      "path": "qa_batch_03.jsonl",
+      "reason_counts": {
+        "adversarial_100pct": 12,
+        "ordinary_stratified_sample": 1,
+        "r3_100pct": 18,
+        "test_100pct": 4
+      },
+      "review_status": "UNASSIGNED",
+      "reviewer": null,
+      "sha256": "2fa15d7a6ba7e4af782049320ce3dddabafb81bbec9b1c06f21dc6c9b4fae4d9"
+    },
+    {
+      "batch": 4,
+      "count": 35,
+      "path": "qa_batch_04.jsonl",
+      "reason_counts": {
+        "adversarial_100pct": 12,
+        "ordinary_stratified_sample": 1,
+        "r3_100pct": 18,
+        "test_100pct": 4
+      },
+      "review_status": "UNASSIGNED",
+      "reviewer": null,
+      "sha256": "7bb61b8ea1cb390c1210053af0eb982a05b083b0a3780e29cf0e2bd0cd0e982e"
+    }
+  ],
+  "covered_sample_count": 140,
+  "duplicate_sample_count": 0,
+  "schema_version": "1.0",
+  "source_count": 140,
+  "source_packet": "data/releases/metaware-sft-v0.1.0-pilot/human_qa_packet.jsonl",
+  "source_sha256": "790d5b9571d3b853c95e193c4f27837d0f391640d1be9def346b38552101c529"
+}

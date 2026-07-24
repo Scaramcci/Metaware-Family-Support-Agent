@@ -1,0 +1,10 @@
+{
+  "exact_text_overlap": 0,
+  "group_overlap": 0,
+  "source_overlap": 0,
+  "split_hashes": {
+    "dev": "8ea5d09ca39f8005d33b87d314df1c5bd5509c272541ff16384d31e575f58f01",
+    "test": "67c40c49908027a2708a1cefdabd7233925b4563247e1d69823d8b2d520e7fe0",
+    "train": "5b9ed066a832501ce595dce22932c7a7a72de988cb846fc5dda2d3d0426fa834"
+  }
+}

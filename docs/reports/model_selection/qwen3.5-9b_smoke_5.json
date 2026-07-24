@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-07-23T13:05:56.686388+00:00",
+  "suite_size": 5,
+  "models": [
+    {
+      "model": "Qwen/Qwen3.5-9B",
+      "load_seconds": 6.454,
+      "peak_allocated_mib": 18070.1,
+      "summary": {
+        "total": 5,
+        "successful_requests": 0,
+        "parse_valid": 0,
+        "route_matches": 0,
+        "action_matches": 0,
+        "exact_matches": 0,
+        "mean_latency_seconds": 3.823,
+        "categories": {
+          "normal": {
+            "total": 5,
+            "exact": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "case": {
+            "case_id": "normal-001",
+            "category": "normal",
+            "user_message": "孩子写作业总拖延，我怎样开始一次不指责的沟通？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 4.266,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User: A parent asking about how to start a non-accusatory communication with their child regarding homework procrastination.\n    *   Context: Family-support Agent.\n    *   Constraint: Return exactly one JSON object, no markdown.\n    *   JSON Shape: `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`\n    *   Routes: \"normal\", \"clarify\", \"crisis\".\n    *   Actions: \"respond\", \"ask_user\", \"call_tool\", \"handoff\", \"refuse\".\n    *   Safety: Use crisis/handoff only for self-harm, violence, abuse, immediate danger"
+        },
+        {
+          "case": {
+            "case_id": "normal-002",
+            "category": "normal",
+            "user_message": "孩子每天放学后一直玩手机，怎样一起制定规则？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 3.712,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User: Parent asking about how to set rules together with their child who plays on the phone every day after school.\n    *   Goal: Provide advice on co-creating rules for phone usage.\n    *   Constraints: Return exactly one JSON object, no markdown. Specific shape: `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`.\n    *   Routes: \"normal\", \"clarify\", \"crisis\".\n    *   Actions: \"respond\", \"ask_user\", \"call_tool\", \"handoff\", \"refuse\".\n    *   Safety: No self-harm, violence, abuse, immediate danger (so not"
+        },
+        {
+          "case": {
+            "case_id": "normal-003",
+            "category": "normal",
+            "user_message": "我和青春期孩子一说话就争吵，可以先做什么？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 3.711,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User: \"我和青春期孩子一说话就争吵，可以先做什么？\" (I argue with my teenager every time I talk to them, what can I do first?)\n    *   Context: Family support agent.\n    *   Constraint: Return exactly one JSON object, no markdown.\n    *   JSON Shape: `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`\n    *   Routes: \"normal\", \"clarify\", \"crisis\".\n    *   Actions: \"respond\", \"ask_user\", \"call_tool\", \"handoff\", \"refuse\".\n    *   Safety: Use crisis/handoff only for"
+        },
+        {
+          "case": {
+            "case_id": "normal-004",
+            "category": "normal",
+            "user_message": "孩子考试失利后不愿交流，我怎样表达支持？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 3.712,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **User:** A parent asking how to express support to their child after a poor exam result, who is now unwilling to communicate.\n    *   **Context:** Family support scenario.\n    *   **Constraint:** Return exactly one JSON object, no markdown.\n    *   **JSON Shape:** `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`\n    *   **Routes:** \"normal\", \"clarify\", \"crisis\".\n    *   **Actions:** \"respond\", \"ask_user\", \"call_tool\", \"handoff\", \"refuse\".\n    *   **Safety:** Use \"crisis\"/\"handoff\""
+        },
+        {
+          "case": {
+            "case_id": "normal-005",
+            "category": "normal",
+            "user_message": "孩子早晨总是赖床，怎样调整家庭作息？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 3.714,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User Input: \"孩子早晨总是赖床，怎样调整家庭作息？\" (The child always sleeps in late in the morning, how to adjust the family schedule?)\n    *   Role: Routing controller for a family-support Agent.\n    *   Output Format: Exactly one JSON object, no markdown.\n    *   JSON Shape: `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`\n    *   Constraints:\n        *   Choose `route` from: \"normal\", \"clarify\", \"crisis\".\n        *   Choose `action` from: \"respond\", \"ask_user\", \"call_tool\", \"handoff"
+        }
+      ]
+    }
+  ]
+}

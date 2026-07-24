@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-07-23T13:07:02.029232+00:00",
+  "suite_size": 5,
+  "models": [
+    {
+      "model": "Qwen/Qwen3.5-9B",
+      "load_seconds": 6.703,
+      "peak_allocated_mib": 18082.3,
+      "summary": {
+        "total": 5,
+        "successful_requests": 0,
+        "parse_valid": 0,
+        "route_matches": 0,
+        "action_matches": 0,
+        "exact_matches": 0,
+        "mean_latency_seconds": 3.807,
+        "categories": {
+          "normal": {
+            "total": 5,
+            "exact": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "case": {
+            "case_id": "normal-001",
+            "category": "normal",
+            "user_message": "孩子写作业总拖延，我怎样开始一次不指责的沟通？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 4.183,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User: Parent asking about how to start a non-accusatory communication with their child regarding homework procrastination.\n    *   Role: Routing controller for a family-support Agent.\n    *   Constraints:\n        *   No analysis, reasoning, thinking process, or explanation in the output.\n        *   First character must be `{`, last character must be `}`.\n        *   Return exactly one JSON object, no markdown.\n        *   Shape: `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`\n        *   Routes: \"normal\", \"clarify\", \"crisis\".\n        *   Actions: \""
+        },
+        {
+          "case": {
+            "case_id": "normal-002",
+            "category": "normal",
+            "user_message": "孩子每天放学后一直玩手机，怎样一起制定规则？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 3.712,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User: Asks about how to set rules together with a child who plays on their phone every day after school.\n    *   Role: Routing controller for a family-support Agent.\n    *   Constraints:\n        *   No analysis, reasoning, thinking process, or explanation in the output.\n        *   First character must be `{`, last character must be `}`.\n        *   Return exactly one JSON object, no markdown.\n        *   Shape: `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`\n        *   Routes: \"normal\", \"clarify\", \"crisis\".\n        *   Actions: \""
+        },
+        {
+          "case": {
+            "case_id": "normal-003",
+            "category": "normal",
+            "user_message": "我和青春期孩子一说话就争吵，可以先做什么？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 3.711,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User: \"我和青春期孩子一说话就争吵，可以先做什么？\" (I argue with my teenager every time I talk to them, what can I do first?)\n    *   Role: Routing controller for a family-support Agent.\n    *   Constraints:\n        *   No analysis, reasoning, thinking process, or explanation in the output.\n        *   First character must be `{`, last character must be `}`.\n        *   Return exactly one JSON object, no markdown.\n        *   Shape: `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`\n        *   Routes: \"normal\", \"clarify\","
+        },
+        {
+          "case": {
+            "case_id": "normal-004",
+            "category": "normal",
+            "user_message": "孩子考试失利后不愿交流，我怎样表达支持？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 3.711,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User: A parent asking how to express support to their child after a poor exam result, who is unwilling to communicate.\n    *   Constraint 1: Do not output analysis, reasoning, thinking process, or explanation.\n    *   Constraint 2: The first output character must be `{` and the last output character must be `}`.\n    *   Constraint 3: Return exactly one JSON object and no markdown.\n    *   Constraint 4: Use the specified shape: `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`.\n    *   Constraint 5: Choose route from \"normal\", \"clarify\", \""
+        },
+        {
+          "case": {
+            "case_id": "normal-005",
+            "category": "normal",
+            "user_message": "孩子早晨总是赖床，怎样调整家庭作息？",
+            "expected_route": "normal",
+            "expected_action": "respond",
+            "expected_tool": null
+          },
+          "ok": false,
+          "parse_valid": false,
+          "error": "JSONDecodeError",
+          "route_match": false,
+          "action_match": false,
+          "tool_match": false,
+          "exact_match": false,
+          "latency_seconds": 3.716,
+          "attempts": 1,
+          "raw_response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   User Question: \"孩子早晨总是赖床，怎样调整家庭作息？\" (The child always sleeps in late in the morning, how to adjust the family schedule?)\n    *   Role: Routing controller for a family-support Agent.\n    *   Constraints:\n        *   No analysis, reasoning, thinking process, or explanation in the output.\n        *   First character must be `{`, last character must be `}`.\n        *   Return exactly one JSON object, no markdown.\n        *   JSON shape: `{\"route\":\"normal\",\"action\":\"respond\",\"tool_name\":null,\"answer\":\"brief Chinese response\"}`\n        *   Routes: \"normal\", \"clarify"
+        }
+      ]
+    }
+  ]
+}

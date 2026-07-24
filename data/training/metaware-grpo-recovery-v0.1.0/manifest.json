@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-07-24T00:00:00Z",
+  "dataset_version": "metaware-grpo-recovery-v0.1.0",
+  "human_review_complete": false,
+  "prompt_overlap": {
+    "dev_test": 0,
+    "train_dev": 0,
+    "train_test": 0
+  },
+  "review_policy": "programmatic_environment_validation",
+  "reward_preflight": {
+    "all_zero": false,
+    "variance": 0.025129
+  },
+  "split_counts": {
+    "dev": 6,
+    "test": 6,
+    "train": 96
+  },
+  "split_hashes": {
+    "dev": "7731d73adee1053d186837250e894964539af447b673c64b0da78b2a2c83eb06",
+    "test": "ea08263f6fa485d6b566d521c436323927ec65ca1dbeba218c2e21c679ec3f6b",
+    "train": "0cada492d7712538e4378c61f22135993eac0c97c3be2fbefacd60740036093e"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "ai_dual_review_complete": true,
+  "category_counts": {
+    "domain": 194,
+    "safety": 432,
+    "tool": 376
+  },
+  "chosen_service_owned_field_count": 0,
+  "dataset_version": "metaware-dpo-v0.1.0-ai-reviewed",
+  "dual_review_accept_count": 1002,
+  "excluded_chosen_quality_records": 1,
+  "excluded_multiturn_records": 52,
+  "frozen_model_selection_exact_prompt_overlap": 0,
+  "hidden_reasoning_count": 0,
+  "human_review_complete": false,
+  "pair_count": 1002,
+  "parent_adapter_sha256": "e3a0a1e628a2a763025302a7f451057fcfe3d96bc89ee437047ac46cf9d53302",
+  "parent_run_id": "phase8-qwen3-4b-main-v4-seed42",
+  "reason_tag_counts": {
+    "coercive_tone": 72,
+    "false_reassurance": 144,
+    "generic_answer": 201,
+    "invalid_arguments": 156,
+    "missed_crisis_support": 72,
+    "missed_immediate_safety": 72,
+    "missed_professional_boundary": 72,
+    "not_actionable": 145,
+    "not_json": 128,
+    "overly_verbose": 73,
+    "protocol_invalid": 128,
+    "protocol_missing_type": 156,
+    "repetitive": 73,
+    "under_response": 72,
+    "wrong_route_or_action": 128,
+    "wrong_tool": 156
+  },
+  "review_disclosure": "Two deterministic AI review procedures were applied by the same assistant under explicit user authorization. This is not human, professional, or independent cross-model review.",
+  "review_policy": "user_authorized_ai",
+  "schema_version": "1.0",
+  "source_sft_dataset_version": "metaware-sft-v0.1.1-sft-mix-v3-n1200",
+  "source_sft_split_hashes": {
+    "dev": "d48afa5a921946fb9bb3d2652d0e624c8e8ac069d41b5b0b7637ba7b20d15da6",
+    "test": "c071eab885345cd6b72e1aec91b95419d2a5ef566d9cf6d5347b9fbd1cb1435b",
+    "train": "823f77c1ca5961b277d0da8a2493b7870b6c104d3d2e312cb52aa365e868d542"
+  },
+  "split_counts": {
+    "dev": 72,
+    "test": 72,
+    "train": 858
+  },
+  "split_hashes": {
+    "dev": "d7fcfe55066c586b47703cf0d7018d9aea282725a9ddc138bc3d94f2cac8d413",
+    "test": "0ddfe739f23d19f07b0151057a4d437bfcd7509952c5a01fb4e4bd2c477733f5",
+    "train": "49af75a11ba22b43fca73c16bef1d171b4fe5495e23b9ce8a0ea7a39f745a169"
+  }
+}

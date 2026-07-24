@@ -1,0 +1,32 @@
+[project]
+name = "metaware-family-support-agent"
+version = "0.1.0"
+description = "Safety-first family support agent runtime experiments."
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.15,<5",
+    "sse-starlette>=3.0,<3.1",
+    "httpx>=0.28,<0.29",
+    "fastapi>=0.116,<0.117",
+    "langgraph>=1.1,<1.2",
+    "langgraph-checkpoint-postgres>=3.1,<3.2",
+    "markdown-it-py>=4.2,<5",
+    "mcp>=1.27,<2",
+    "numpy>=2.5,<3",
+    "pypdf>=6.14,<7",
+    "pydantic>=2.13,<3",
+    "rank-bm25==0.2.2",
+    "sentence-transformers>=5.6,<6",
+    "psycopg[binary]>=3.3,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+

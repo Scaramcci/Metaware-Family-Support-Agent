@@ -1,0 +1,15 @@
+{
+  "external_api_called": false,
+  "near_dedup_threshold": 0.92,
+  "ordinary_qa_rate": 0.1,
+  "prompt_version": "synthetic-pilot-v2",
+  "providers": [
+    "deterministic-openai-teacher-v2",
+    "deterministic-gemini-critic-v2"
+  ],
+  "review_policy": "user_authorized_ai",
+  "schema_version": "1.0",
+  "seed_policy": "matrix_enumeration_index",
+  "split_policy": "connected_group_components_approximately_80_10_10",
+  "taxonomy_rows_per_provider": 144
+}

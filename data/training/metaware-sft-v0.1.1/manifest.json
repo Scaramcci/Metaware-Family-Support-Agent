@@ -1,0 +1,39 @@
+{
+  "base_record_count": 266,
+  "base_source_counts": {
+    "domain": 50,
+    "safety": 168,
+    "tool": 48
+  },
+  "base_split_counts": {
+    "dev": 36,
+    "test": 36,
+    "train": 194
+  },
+  "dataset_version": "metaware-sft-v0.1.1-sft-mix-v1",
+  "effective_split_counts": {
+    "dev": 36,
+    "test": 36,
+    "train": 300
+  },
+  "effective_train_source_counts": {
+    "domain": 100,
+    "safety": 100,
+    "tool": 100
+  },
+  "hidden_reasoning_records": 0,
+  "schema_version": "1.0",
+  "seed": 42,
+  "service_owned_fields_in_assistant_outputs": 0,
+  "source_release": "data/releases/metaware-sft-v0.1.1-ai-reviewed",
+  "source_release_sha256": "e7039243acfb165e8867b1f823c30c312e439fa69553ebcf9572c11354ec70a8",
+  "source_release_status": "AI_QA_COMPLETE",
+  "source_review_policy": "user_authorized_ai",
+  "split_hashes": {
+    "dev": "d48afa5a921946fb9bb3d2652d0e624c8e8ac069d41b5b0b7637ba7b20d15da6",
+    "test": "c071eab885345cd6b72e1aec91b95419d2a5ef566d9cf6d5347b9fbd1cb1435b",
+    "train": "09a78cd4e2d7552d0471e1cc6d1f893c644cd7754c38607fe9957fe7af9cb1bd"
+  },
+  "system_prompt_sha256": "2f19b5e0744992c1217d033ced18f1e7cf41402920c6f8440391ce19306156a0",
+  "tool_observations_environment_executed": 24
+}
