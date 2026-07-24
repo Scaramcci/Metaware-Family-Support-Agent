@@ -24,6 +24,7 @@ class SourceEntry(RAGModel):
     source_path: Annotated[str, Field(min_length=1, max_length=500)]
     source_format: Literal["markdown", "html", "pdf"]
     sha256: Annotated[str, Field(pattern=r"^[a-f0-9]{64}$")]
+    checksum_mode: Literal["raw", "canonical_text"] = "raw"
     license_id: Annotated[str, Field(min_length=1, max_length=100)]
     license_verified: bool
     language: Annotated[str, Field(min_length=2, max_length=16)]

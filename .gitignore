@@ -10,4 +10,5 @@ build/
 *.egg-info/
 
 
-artifacts/
+artifacts/*
+!artifacts/index.json

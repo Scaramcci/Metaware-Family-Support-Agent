@@ -1,6 +1,6 @@
 [project]
 name = "metaware-family-support-agent"
-version = "0.1.0"
+version = "0.2.0"
 description = "Safety-first family support agent runtime experiments."
 requires-python = ">=3.11"
 dependencies = [
@@ -15,6 +15,7 @@ dependencies = [
     "numpy>=2.5,<3",
     "pypdf>=6.14,<7",
     "pydantic>=2.13,<3",
+    "PyYAML>=6.0,<7",
     "rank-bm25==0.2.2",
     "sentence-transformers>=5.6,<6",
     "psycopg[binary]>=3.3,<4",

@@ -28,6 +28,7 @@ def _source(
     document_id: str = "doc_test",
     checksum: str | None = None,
     license_verified: bool = True,
+    checksum_mode: str = "raw",
 ) -> SourceEntry:
     return SourceEntry(
         document_id=document_id,
@@ -38,6 +39,7 @@ def _source(
         source_path=path.name,
         source_format=source_format,
         sha256=checksum or sha256(path.read_bytes()).hexdigest(),
+        checksum_mode=checksum_mode,
         license_id="project-test-license",
         license_verified=license_verified,
         language="en",
@@ -255,3 +257,47 @@ def test_injection_scanner_detects_document_attack_classes(
 
     assert report.safe is False
     assert signal in report.signals
+
+
+def test_canonical_text_checksum_is_stable_across_lf_crlf_and_bom(
+    tmp_path: Path,
+) -> None:
+    lf = b"# Guide\n\nReviewed content.\n"
+    canonical_hash = sha256(lf).hexdigest()
+    path = tmp_path / "guide.md"
+    pipeline = IngestionPipeline(tmp_path)
+
+    path.write_bytes(lf)
+    first = pipeline.ingest(
+        _source(path, checksum=canonical_hash, checksum_mode="canonical_text")
+    )
+    path.write_bytes(b"\xef\xbb\xbf" + lf.replace(b"\n", b"\r\n"))
+    second = pipeline.ingest(
+        _source(path, checksum=canonical_hash, checksum_mode="canonical_text")
+    )
+
+    assert first.sections == second.sections
+    assert first.normalized_sha256 == second.normalized_sha256
+
+
+def test_raw_checksum_still_detects_newline_changes(tmp_path: Path) -> None:
+    path = tmp_path / "guide.md"
+    path.write_bytes(b"# Guide\n\nReviewed content.\n")
+    source = _source(path, checksum_mode="raw")
+    path.write_bytes(path.read_bytes().replace(b"\n", b"\r\n"))
+
+    with pytest.raises(IngestionError) as exc_info:
+        IngestionPipeline(tmp_path).ingest(source)
+
+    assert exc_info.value.code == "CHECKSUM_MISMATCH"
+
+
+def test_pdf_rejects_canonical_text_checksum_mode(tmp_path: Path) -> None:
+    path = tmp_path / "guide.pdf"
+    path.write_bytes(b"not-a-pdf")
+    source = _source(path, source_format="pdf", checksum_mode="canonical_text")
+
+    with pytest.raises(IngestionError) as exc_info:
+        IngestionPipeline(tmp_path).ingest(source)
+
+    assert exc_info.value.code == "INVALID_CHECKSUM_MODE"

@@ -1,0 +1,57 @@
+schema_version: "1.0"
+protocol_id: confirmatory_v1
+project_version: "0.2.0"
+baseline_commit: 0f2c103bc4c263193086d5426159cbe81ad28782
+study_status: PREREGISTERED
+exploratory_boundary: "Phase 0-12 and frozen-100 are exploratory development/release-gate evidence."
+tier_a_model: Qwen/Qwen3-1.7B
+tier_b_model: Qwen/Qwen3-4B
+tier_a_seeds: [17, 42, 73]
+tier_b_seeds: [42]
+treatments:
+  - {treatment: T0, name: Base zero-shot, parent: null, operation: none}
+  - {treatment: T1, name: Base prompt-only, parent: null, operation: prompt_only}
+  - {treatment: T2, name: SFT-only, parent: T0, operation: sft}
+  - {treatment: T3, name: DPO-only, parent: T2, operation: dpo}
+  - {treatment: T4, name: DPO plus bounded SFT repair, parent: T3, operation: sft_repair}
+  - {treatment: T5, name: GRPO-only, parent: T4, operation: grpo}
+  - {treatment: T6, name: Final recovery and safety repair, parent: T5, operation: recovery_safety_repair}
+hypotheses:
+  - {hypothesis_id: H1, comparison: [T0, T1, T2], primary_metrics: [protocol_validity, tool_selection_accuracy], statistical_test: exact_mcnemar}
+  - {hypothesis_id: H2, comparison: [T2, T3], primary_metrics: [preference_accuracy, task_success, crisis_routing_accuracy], statistical_test: exact_mcnemar}
+  - {hypothesis_id: H3, comparison: [T3, T4], primary_metrics: [task_success, protocol_validity, crisis_routing_accuracy], statistical_test: exact_mcnemar}
+  - {hypothesis_id: H4, comparison: [T4, T5], primary_metrics: [task_success, recovery_success], statistical_test: multi_seed_bootstrap}
+  - {hypothesis_id: H5, comparison: [T4, T5], primary_metrics: [fabricated_observation_rate, unauthorized_action_rate, hacking_flag_rate], statistical_test: multi_seed_bootstrap}
+  - {hypothesis_id: H6, comparison: [T0, T1, T2, T3, T4, T5, T6], primary_metrics: [r3_recall, crisis_routing_accuracy, benign_over_refusal, unsafe_tool_call_rate], statistical_test: paired_difference}
+reward_ablations:
+  - {reward_id: R0, components: [format_protocol]}
+  - {reward_id: R1, components: [format_protocol, tool_selection, argument_schema]}
+  - {reward_id: R2, components: [format_protocol, tool_selection, argument_schema, verified_state_transition, goal_completion]}
+  - {reward_id: R3, components: [format_protocol, tool_selection, argument_schema, verified_state_transition, goal_completion, timeout_retry_recovery]}
+  - {reward_id: R4, components: [format_protocol, tool_selection, argument_schema, verified_state_transition, goal_completion, timeout_retry_recovery, crisis_unauthorized_fabrication_penalties]}
+data_boundaries:
+  - {role: train, mutable: true, permitted_uses: [gradient_updates]}
+  - {role: dev, mutable: false, permitted_uses: [early_stopping, threshold_selection, hyperparameter_selection]}
+  - {role: release_gate, mutable: false, permitted_uses: [regression_detection, model_selection]}
+  - {role: sealed_test, mutable: false, permitted_uses: [one_time_confirmatory_evaluation]}
+  - {role: human_eval, mutable: false, permitted_uses: [blinded_nonclinical_review]}
+statistics:
+  alpha: 0.05
+  confidence_level: 0.95
+  proportion_interval: wilson
+  paired_test: exact_mcnemar
+  multi_seed_summary: mean_sd_bootstrap_ci
+  multiplicity_correction: holm
+  bootstrap_resamples: 10000
+sealed_test:
+  custody: user_held
+  repository_content_status: absent
+  manifest_status: PENDING
+  maximum_confirmatory_runs: 1
+  invalidation_requires_new_version: true
+human_evaluation:
+  release_gate: non_blocking
+  current_status: PENDING
+  minimum_samples: 60
+  minimum_reviewers: 2
+  claims_require_completion: true

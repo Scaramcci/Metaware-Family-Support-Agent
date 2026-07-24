@@ -61,11 +61,22 @@ class IngestionPipeline:
             raw_bytes = path.read_bytes()
         except OSError as exc:
             raise IngestionError("SOURCE_UNAVAILABLE", "source file is unavailable") from exc
-        digest = sha256(raw_bytes).hexdigest()
+        checksum_bytes = (
+            _canonical_text_bytes(raw_bytes)
+            if source.checksum_mode == "canonical_text"
+            else raw_bytes
+        )
+        if source.checksum_mode == "canonical_text" and source.source_format == "pdf":
+            raise IngestionError(
+                "INVALID_CHECKSUM_MODE",
+                "PDF sources require raw-byte checksums",
+            )
+        digest = sha256(checksum_bytes).hexdigest()
         if digest != source.sha256:
             raise IngestionError("CHECKSUM_MISMATCH", "source checksum does not match")
 
-        sections, security_text = self._parse(source, path, raw_bytes)
+        parse_bytes = checksum_bytes if source.checksum_mode == "canonical_text" else raw_bytes
+        sections, security_text = self._parse(source, path, parse_bytes)
         normalized = "\n\n".join(section.text for section in sections)
         report = scan_document(security_text)
         return ParsedDocument(
@@ -106,6 +117,17 @@ class IngestionPipeline:
             sections = _parse_pdf(source.document_id, path)
             return sections, "\n\n".join(section.text for section in sections)
         raise IngestionError("UNSUPPORTED_FORMAT", "source format is unsupported")
+
+
+def _canonical_text_bytes(raw_bytes: bytes) -> bytes:
+    try:
+        text = raw_bytes.decode("utf-8-sig")
+    except UnicodeDecodeError as exc:
+        raise IngestionError(
+            "INVALID_ENCODING",
+            "text sources must be valid UTF-8",
+        ) from exc
+    return text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
 
 
 class ParentChildChunker:

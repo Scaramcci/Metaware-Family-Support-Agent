@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "artifacts-phase8-phase8-qwen3-4b-main-v4-seed42-phase8-verification",
+      "license": "Apache-2.0 for original metadata; model artifacts retain upstream terms",
+      "location": null,
+      "parent_sha256": null,
+      "repository_path": "artifacts/phase8/phase8-qwen3-4b-main-v4-seed42/phase8_verification.json",
+      "sha256": "bb1a62878d8e33d921c4714c1a2bdddbf744c748263d4d8eb3e865be3143cf50",
+      "size_bytes": 3332,
+      "stage": "exploratory_phase12",
+      "status": "local_only"
+    },
+    {
+      "artifact_id": "artifacts-phase9-phase9-qwen3-4b-dpo-main-v11-balanced-repair-seed42-phase9-verification",
+      "license": "Apache-2.0 for original metadata; model artifacts retain upstream terms",
+      "location": null,
+      "parent_sha256": null,
+      "repository_path": "artifacts/phase9/phase9-qwen3-4b-dpo-main-v11-balanced-repair-seed42/phase9_verification.json",
+      "sha256": "657c1f81f110439a4e998fe00195773d0c7a2d0aa900df3cb5974975b39bd291",
+      "size_bytes": 2002,
+      "stage": "exploratory_phase12",
+      "status": "local_only"
+    },
+    {
+      "artifact_id": "artifacts-phase10-phase10-qwen3-4b-grpo-main-v6-shaped-recovery-seed42-phase10-verification",
+      "license": "Apache-2.0 for original metadata; model artifacts retain upstream terms",
+      "location": null,
+      "parent_sha256": null,
+      "repository_path": "artifacts/phase10/phase10-qwen3-4b-grpo-main-v6-shaped-recovery-seed42/phase10_verification.json",
+      "sha256": "a679122205c51bc1b3313c22b8e441292d45bbc55b52185accd2e8dea45d54a8",
+      "size_bytes": 4282,
+      "stage": "exploratory_phase12",
+      "status": "local_only"
+    },
+    {
+      "artifact_id": "artifacts-phase11-demo-scenarios",
+      "license": "Apache-2.0 for original metadata; model artifacts retain upstream terms",
+      "location": null,
+      "parent_sha256": null,
+      "repository_path": "artifacts/phase11/demo_scenarios.json",
+      "sha256": "d96aac5cb4ce04f6af2eee7aa283d1f16b7c48841d77a1007228ff3f594dc256",
+      "size_bytes": 1690,
+      "stage": "exploratory_phase12",
+      "status": "local_only"
+    },
+    {
+      "artifact_id": "artifacts-phase11-phase11-verification",
+      "license": "Apache-2.0 for original metadata; model artifacts retain upstream terms",
+      "location": null,
+      "parent_sha256": null,
+      "repository_path": "artifacts/phase11/phase11_verification.json",
+      "sha256": "d055eca0255f477d3efb26ee6d30bc3ab088c52c82c494b9e2b87287811f5cf9",
+      "size_bytes": 4858,
+      "stage": "exploratory_phase12",
+      "status": "local_only"
+    },
+    {
+      "artifact_id": "artifacts-phase11-vllm-4090-benchmark",
+      "license": "Apache-2.0 for original metadata; model artifacts retain upstream terms",
+      "location": null,
+      "parent_sha256": null,
+      "repository_path": "artifacts/phase11/vllm_4090_benchmark.json",
+      "sha256": "6686cb1217e0afbbc926c38910fbcaf0d45ab5716e93d3cd98f1cd6f8f29be38",
+      "size_bytes": 3040,
+      "stage": "exploratory_phase12",
+      "status": "local_only"
+    }
+  ],
+  "schema_version": "1.0"
+}

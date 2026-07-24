@@ -1,0 +1,22 @@
+{
+  "evidence_classification": "exploratory_engineering_study",
+  "evidence_paths": [
+    "docs/progress/PHASE_PROGRESS.md",
+    "docs/release/CLAIM_EVIDENCE_MATRIX.md",
+    "artifacts/index.json"
+  ],
+  "legacy_revisions": {
+    "Metaware-counseling-Agent": "1fd9ccc71775c98bb3025641c87bd1825e45f56b",
+    "Mini-LLM-PostTraining-Lab": "40a818194ed76da473ab257671ccf7fa73b1ed8c"
+  },
+  "phase_range": "0-12",
+  "schema_version": "1.0",
+  "snapshot_id": "phase12_exploratory_baseline",
+  "source_commit": "0f2c103bc4c263193086d5426159cbe81ad28782",
+  "status": "FROZEN",
+  "tests": {
+    "collected": 257,
+    "passed": 256,
+    "skipped": 1
+  }
+}

@@ -4,6 +4,8 @@ A safety-first, non-medical family-support agent built as an evidence-backed 12-
 
 > This is an educational prototype, not medical care, diagnosis, therapy, or emergency services. High-risk inputs bypass the generative agent and receive deterministic escalation guidance.
 
+> **Research enhancement status:** Phase 0–12 results below are preserved as exploratory engineering evidence. Confirmatory study v1 is preregistered but has not run; its user-held sealed test and blinded human evaluation are `PENDING`. See the [preregistration](docs/research/PREREGISTRATION.md).
+
 ## What is verified
 
 | Area | Frozen result |
@@ -41,7 +43,7 @@ The model may propose an action; policy and tool layers own identity, permission
 
 ## Quick start: deterministic demo
 
-Requires Python 3.12.
+Requires Python 3.11 or 3.12. Linux/WSL2 is the primary environment; use the PowerShell commands below on Windows.
 
 ```bash
 python3 -m venv .venv
@@ -52,6 +54,15 @@ METAWARE_PROVIDER=deterministic .venv/bin/uvicorn metaware.api.app:app --host 12
 ```
 
 Open `http://127.0.0.1:8000`. The deterministic provider is for system-path demonstration and is never presented as model quality.
+
+Windows PowerShell:
+
+```powershell
+py -3.12 -m venv .venv
+.venv\Scripts\python -m pip install -e ".[dev]"
+.venv\Scripts\python -m pytest -q
+.venv\Scripts\python scripts\verify_research_protocol.py
+```
 
 ## Local model deployment
 
@@ -89,6 +100,9 @@ A native live benchmark can be reproduced after starting the same vLLM endpoint:
 - [Interview guide](docs/release/INTERVIEW_GUIDE.md)
 - [Three-minute demo](docs/demo/metaware_demo.mp4) and [script](docs/demo/DEMO_SCRIPT.md)
 - [Progress ledger](docs/progress/PHASE_PROGRESS.md)
+- [Confirmatory preregistration](docs/research/PREREGISTRATION.md)
+- [Project evolution and legacy migration](docs/research/PROJECT_EVOLUTION.md)
+- [AI assistance disclosure](docs/research/AI_ASSISTANCE_DISCLOSURE.md)
 
 ## Known limitations
 

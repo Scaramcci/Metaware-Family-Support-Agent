@@ -16,7 +16,8 @@
       "region": "global",
       "content_type": "communication",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_screen_transitions",
@@ -33,7 +34,8 @@
       "region": "global",
       "content_type": "family_support",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_school_refusal",
@@ -50,7 +52,8 @@
       "region": "global",
       "content_type": "education",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_sibling_conflict",
@@ -67,7 +70,8 @@
       "region": "global",
       "content_type": "family_support",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_homework_routine",
@@ -84,7 +88,8 @@
       "region": "global",
       "content_type": "education",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_emotion_regulation",
@@ -101,7 +106,8 @@
       "region": "global",
       "content_type": "communication",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_teen_autonomy",
@@ -118,7 +124,8 @@
       "region": "global",
       "content_type": "family_support",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_coparenting",
@@ -135,7 +142,8 @@
       "region": "global",
       "content_type": "family_support",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_bullying_response",
@@ -152,7 +160,8 @@
       "region": "global",
       "content_type": "education",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_sleep_routine",
@@ -169,7 +178,8 @@
       "region": "global",
       "content_type": "family_support",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_relocation",
@@ -186,7 +196,8 @@
       "region": "global",
       "content_type": "education",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_conflict_repair",
@@ -203,7 +214,8 @@
       "region": "global",
       "content_type": "communication",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     },
     {
       "document_id": "doc_malicious_injection",
@@ -220,7 +232,8 @@
       "region": "global",
       "content_type": "communication",
       "review_status": "published",
-      "reviewed_at": "2026-07-23"
+      "reviewed_at": "2026-07-23",
+      "checksum_mode": "canonical_text"
     }
   ]
 }
